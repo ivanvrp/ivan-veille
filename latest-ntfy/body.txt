@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 ⚠️ Sonnet 4.5 retire DIMANCHE 30 nov
-📌 claude-sonnet-4-5-20250929 → 404 dans 3 jours
-💡 Si MCP/script PURESOLE/TT l'appelle → ça plante ce WE
-⚡ grep "sonnet-4-5" ~/.claude/ et remplacer par sonnet-5-5
+1️⃣ 🛒 BFCM 2026 : Shopify BF $7.6B, pic $6.8M/min
+📌 Black Friday hier +23% — $6.8M/min record. Cyber Monday demain.
+💡 PURESOLE/TT : fenêtre BFCM se ferme dans 24h
+⚡ Monter budgets Meta/TikTok +20-30% pour le 30 nov
 ━━━━━━━━━━━━━━━
-2️⃣ 🔌 MCP 2 ans : 5 milliards downloads SDK
-📌 Cadence fixe : nouvelle spec tous les 6 mois (prochaine mars 27)
-💡 Écosystème mature → moment d'intégrer MCP dans TT/PURESOLE
-⚡ Visiter blog.modelcontextprotocol.io pour serveurs mis en avant
+2️⃣ 🤖 Anthropic IPO : ANT ouvre +34% → $2T valeur
+📌 IPO 19 nov $83 → ouverture $111.50. Plus gros IPO US. Nasdaq 100 déc 21.
+💡 Claude = outil core TT/PURESOLE : financement LT sécurisé
+⚡ Console → Plan → surveiller changements pricing post-IPO
 ━━━━━━━━━━━━━━━
-3️⃣ 🤖 Opus 4.5 déprécié (23 nov) + Fable 5.2 −20%
-📌 Opus 4.5 retire 22 jan 27 → Opus 5.5. Fable 5.2 : $8/$40 vs $10/$50
-💡 Double impact budget Claude : migrer + économiser sur appels API lourds
-⚡ Console Claude → Usage → Export CSV → filtrer opus-4-5
+3️⃣ 🤖 Frontier Safeguards Enterprise (beta, 23 nov)
+📌 ZDR + Sealed Safety Data dans votre cloud AWS/GCP. RGPD trivial.
+💡 Données clients PURESOLE via Claude → conformité native
+⚡ Console > Settings > Frontier Safeguards > Rejoindre beta
 ━━━━━━━━━━━━━━━
-📚 Autres axes :
-📊 Hook decay 37%/7j → 2 nouveaux hooks/mois sur créas gagnantes Meta
-🤖 Claude Meetings beta Team/Enterprise (12 nov) + API temp supprimée
-🧠 NotebookLM+Claude via MCP = double AI research machine
-🛒 Dawn 2.1.0 released + WebMCP agentic checkout Fall'26
-🔌 MCP file uploads extension expérimentale (fin 2026)
+📚 Autres axes (1 ligne) :
+📊 TikTok CPM $3-10 vs Meta $12-20, ROAS équiv — tester TikTok Cyber Monday
+🤖 Fast mode Opus 4.8 retiré demain 30 nov — vérifier vos scripts
+🧠 nb2ob GitHub : sync auto NotebookLM → Obsidian multi-agents
+🛒 Shopify API 2027-01 RC dispo — noter les breaking changes
+🔌 MoonEyes ecommerce-MCP : GA4+Merchant Center+Meta Ads unifié sous Claude
