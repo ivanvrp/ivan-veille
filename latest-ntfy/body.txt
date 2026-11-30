@@ -1,23 +1,22 @@
-🔥 TOP 3 (à actionner)
+🔥 MUST-WATCH (3 vidéos)
 ━━━━━━━━━━━━━━━
-1️⃣ 🛒 BFCM 2026 : Shopify BF $7.6B, pic $6.8M/min
-📌 Black Friday hier +23% — $6.8M/min record. Cyber Monday demain.
-💡 PURESOLE/TT : fenêtre BFCM se ferme dans 24h
-⚡ Monter budgets Meta/TikTok +20-30% pour le 30 nov
+1️⃣ Claude Skills over MCP: Tools Get Workflows
+💡 Bêta publique : serveur livre outils + workflow guidé + elicitation Shopify
+⚡ Activer sur Claude Code v2.1.331+ (Pro/Max/Ultra)
 ━━━━━━━━━━━━━━━
-2️⃣ 🤖 Anthropic IPO : ANT ouvre +34% → $2T valeur
-📌 IPO 19 nov $83 → ouverture $111.50. Plus gros IPO US. Nasdaq 100 déc 21.
-💡 Claude = outil core TT/PURESOLE : financement LT sécurisé
-⚡ Console → Plan → surveiller changements pricing post-IPO
+2️⃣ Experimental Feature: Code Mode (-71% tokens)
+💡 REPL JS parallèle → 71% moins de tokens, sessions 2h arrière-plan
+⚡ Ajouter CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 dans settings.json
 ━━━━━━━━━━━━━━━
-3️⃣ 🤖 Frontier Safeguards Enterprise (beta, 23 nov)
-📌 ZDR + Sealed Safety Data dans votre cloud AWS/GCP. RGPD trivial.
-💡 Données clients PURESOLE via Claude → conformité native
-⚡ Console > Settings > Frontier Safeguards > Rejoindre beta
+3️⃣ Anthropic: New Rules of Claude Code (Opus 5.5)
+💡 CLAUDE.md évolue, Auto mode + hard_deny + /doctor prompt-audit
+⚡ Lancer /doctor prompt-audit sur tes CLAUDE.md dès maintenant
 ━━━━━━━━━━━━━━━
-📚 Autres axes (1 ligne) :
-📊 TikTok CPM $3-10 vs Meta $12-20, ROAS équiv — tester TikTok Cyber Monday
-🤖 Fast mode Opus 4.8 retiré demain 30 nov — vérifier vos scripts
-🧠 nb2ob GitHub : sync auto NotebookLM → Obsidian multi-agents
-🛒 Shopify API 2027-01 RC dispo — noter les breaking changes
-🔌 MoonEyes ecommerce-MCP : GA4+Merchant Center+Meta Ads unifié sous Claude
+🚀 SKILLS PROPOSÉS : 4
+• shopify-workflow-manager (3-5h, impact ⭐⭐⭐⭐⭐)
+• ecom-data-analyst (2-3h, impact ⭐⭐⭐⭐)
+• ecom-security-audit (1-2h, impact ⭐⭐⭐⭐)
+• ai-marketing-project-manager (3-4h, impact ⭐⭐⭐⭐⭐)
+━━━━━━━━━━━━━━━
+💡 Insight cross-vidéos :
+Skills over MCP + Code Mode + Auto mode = Claude devient chef de projet autonome pour TempleTwins/PURESOLE — workflows guidés, confirmations critiques, arrière-plan 2h.
