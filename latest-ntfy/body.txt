@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🛒 BFCM 2026 : Shopify BF $7.6B, pic $6.8M/min
-📌 Black Friday hier +23% — $6.8M/min record. Cyber Monday demain.
-💡 PURESOLE/TT : fenêtre BFCM se ferme dans 24h
-⚡ Monter budgets Meta/TikTok +20-30% pour le 30 nov
+1️⃣ 🔌 MCP Servers v2.6.0 — 8 CVEs corrigés
+📌 Release officielle nov 27 : 8 failles git/filesystem/fetch/memory — bypass credential redaction, lecture hors-sandbox
+💡 Ivan : Claude Code utilise ces MCP servers → risque réel sur les projets TT/PURESOLE
+⚡ npm update @modelcontextprotocol/server-memory server-filesystem
 ━━━━━━━━━━━━━━━
-2️⃣ 🤖 Anthropic IPO : ANT ouvre +34% → $2T valeur
-📌 IPO 19 nov $83 → ouverture $111.50. Plus gros IPO US. Nasdaq 100 déc 21.
-💡 Claude = outil core TT/PURESOLE : financement LT sécurisé
-⚡ Console → Plan → surveiller changements pricing post-IPO
+2️⃣ 🤖 Claude Managed Agents sur Bedrock — beta ouverte
+📌 Agents serverless Anthropic/AWS dispo déc 2 : skills, MCP, web search, billing AWS
+💡 Ivan : Déployer agent e-com sans infra — analyse catalogue PURESOLE sous 15min
+⚡ platform.claude.com → activer AWS → créer agent veille produit
 ━━━━━━━━━━━━━━━
-3️⃣ 🤖 Frontier Safeguards Enterprise (beta, 23 nov)
-📌 ZDR + Sealed Safety Data dans votre cloud AWS/GCP. RGPD trivial.
-💡 Données clients PURESOLE via Claude → conformité native
-⚡ Console > Settings > Frontier Safeguards > Rejoindre beta
+3️⃣ 📊 Post-BFCM Meta — Ne pas aller dark en décembre
+📌 CPM +40% pour les marques arrêtées post-BF. ABO "Christmas gifts" séparé de l'ASC.
+💡 Ivan : Fenêtre déc 1-15 pour TT/PURESOLE avec créas gift-angle, pas recycler BF
+⚡ 1 ABO manuel 3 créas UGC hook "offre-lui..." €30/j lookalike warm
 ━━━━━━━━━━━━━━━
 📚 Autres axes (1 ligne) :
-📊 TikTok CPM $3-10 vs Meta $12-20, ROAS équiv — tester TikTok Cyber Monday
-🤖 Fast mode Opus 4.8 retiré demain 30 nov — vérifier vos scripts
-🧠 nb2ob GitHub : sync auto NotebookLM → Obsidian multi-agents
-🛒 Shopify API 2027-01 RC dispo — noter les breaking changes
-🔌 MoonEyes ecommerce-MCP : GA4+Merchant Center+Meta Ads unifié sous Claude
+📊 Hook rate Meta = 30%+ bon, brief les 3s séparément (Skaler 2026)
+🤖 Anthropic signe joint statement post-quantum PQC NIST (2 déc)
+🧠 Claude requête NotebookLM via MCP → une interface pour tout
+🛒 Shopify : deadline offline tokens custom apps passée le 1 déc — vérifier TT/PURESOLE
+🔌 MCP roadmap : prochaine spec repoussée à mars 2027 — Claude dépasse 10k connecteurs
