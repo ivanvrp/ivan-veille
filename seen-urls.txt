@@ -1,10 +1,3 @@
-https://www.gradually.ai/en/changelogs/claude-code/
-https://commonthreadco.com/blogs/coachs-corner/meta-holiday-insights-center-2026-q4-ecommerce
-https://itnext.io/mcp-2-0-is-mostly-deletion-thats-the-good-part-3584c824aba4
-https://ugccopilot.ai/compare/higgsfield-vs-arcads/
-https://www.relevantaudience.com/meta/meta-ad-creative-diversification-same-hook-same-ad/
-https://claude.com/blog/bringing-mcp-2026-07-28-to-claude
-https://community.obsidian.md/plugins/obvec-sync
 https://noqta.tn/en/blog/ai-second-brain-obsidian-claude-personal-os-2026
 https://shopify.dev/changelog/new-ach-support-for-deferred-payments
 https://commonthreadco.com/blogs/coachs-corner/every-shopify-update-in-2026-updated-weekly
@@ -198,3 +191,10 @@ https://www.ringly.io/blog/shopify-bfcm-statistics-2026
 https://limelightmarketing.com/blogs/blog-creative-is-the-new-targeting/
 https://www.dropified.com/blog/facebook-ecommerce-ads
 https://www.wrdw.com/2026/11/19/anthropic-begins-trading-15-trillion-company-biggest-ipo-record/
+https://code.claude.com/docs/en/changelog
+https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+https://apify.com/nexgendata/ecommerce-intelligence-mcp-server
+https://community.obsidian.md/plugins/star-notebooklm
+https://www.get-ryze.ai/blog/boxing-day-meta-ads-post-holiday-clearance
+https://dev.to/davide_conte_12a899361ed1/i-built-an-mcp-server-for-shopify-and-stripe-write-operations-the-gap-nobody-filled-n6
+https://impactconversion.com/blog/shopify-cro-whats-moving-the-needle-2026
