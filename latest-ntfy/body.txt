@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🛒 BFCM 2026 : Shopify BF $7.6B, pic $6.8M/min
-📌 Black Friday hier +23% — $6.8M/min record. Cyber Monday demain.
-💡 PURESOLE/TT : fenêtre BFCM se ferme dans 24h
-⚡ Monter budgets Meta/TikTok +20-30% pour le 30 nov
+1️⃣ 🤖 Claude Code 2.1.337 — /plugin install + skills background
+📌 1 commande installe n'importe quel plugin GitHub. Skills tournent en arrière-plan sans bloquer le chat.
+💡 Automations TT/PURESOLE : déploiement plugins custom en 0 config JSON
+⚡ /plugin install <owner/repo> dans Claude Code terminal
 ━━━━━━━━━━━━━━━
-2️⃣ 🤖 Anthropic IPO : ANT ouvre +34% → $2T valeur
-📌 IPO 19 nov $83 → ouverture $111.50. Plus gros IPO US. Nasdaq 100 déc 21.
-💡 Claude = outil core TT/PURESOLE : financement LT sécurisé
-⚡ Console → Plan → surveiller changements pricing post-IPO
+2️⃣ 🔌 claude mcp add --web — MCP remote sans fichier config
+📌 1 ligne de terminal connecte un serveur MCP distant. Dispo sur plans payants dès maintenant.
+💡 Polar Analytics MCP (Shopify+Meta+GA4) connecté en 30s au lieu de débugger du YAML
+⚡ claude mcp add --web <url-mcp> pour brancher le store data
 ━━━━━━━━━━━━━━━
-3️⃣ 🤖 Frontier Safeguards Enterprise (beta, 23 nov)
-📌 ZDR + Sealed Safety Data dans votre cloud AWS/GCP. RGPD trivial.
-💡 Données clients PURESOLE via Claude → conformité native
-⚡ Console > Settings > Frontier Safeguards > Rejoindre beta
+3️⃣ 📊 Meta Q5 — fenêtre créa post-BFCM Jan 1-15 sous-exploitée
+📌 Concurrence pub en chute libre + audiences chauffées BFCM = ROAS historiques sur Advantage+
+💡 Stocks post-BFCM TT/PURESOLE à écouler à ROAS optimal vs creux mi-jan
+⚡ 2-3 créas "New Year" avant 20 déc, lancer le 26 déc
 ━━━━━━━━━━━━━━━
 📚 Autres axes (1 ligne) :
-📊 TikTok CPM $3-10 vs Meta $12-20, ROAS équiv — tester TikTok Cyber Monday
-🤖 Fast mode Opus 4.8 retiré demain 30 nov — vérifier vos scripts
-🧠 nb2ob GitHub : sync auto NotebookLM → Obsidian multi-agents
-🛒 Shopify API 2027-01 RC dispo — noter les breaking changes
-🔌 MoonEyes ecommerce-MCP : GA4+Merchant Center+Meta Ads unifié sous Claude
+📊 TikTok : hook demo-first dans 2s = 35-55% hook rate benchmark 2026
+🤖 ⚠️ Claude Design ferme le 14 déc — exporter avant la deadline
+🧠 Star NotebookLM plugin Obsidian : envoie la note active à NLM en 1 clic
+🛒 Shopify CRO : frais cachés checkout = #1 abandon — afficher dès la fiche produit
+🔌 Apify MCP e-com : pricing concurrents Shopify queryable via Claude
