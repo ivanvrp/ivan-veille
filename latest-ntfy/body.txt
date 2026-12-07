@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Code 2.1.337 — /plugin install + skills background
-📌 1 commande installe n'importe quel plugin GitHub. Skills tournent en arrière-plan sans bloquer le chat.
-💡 Automations TT/PURESOLE : déploiement plugins custom en 0 config JSON
-⚡ /plugin install <owner/repo> dans Claude Code terminal
+1️⃣ 🤖 Claude Code v2.1.337 — Background skills & plugin git
+📌 Skills lancés en arrière-plan, install plugin depuis GitHub en 1 ligne
+💡 Automatise TT/PURESOLE sans bloquer le terminal
+⚡ Tester `/plugin install owner/repo` sur un plugin créas
 ━━━━━━━━━━━━━━━
-2️⃣ 🔌 claude mcp add --web — MCP remote sans fichier config
-📌 1 ligne de terminal connecte un serveur MCP distant. Dispo sur plans payants dès maintenant.
-💡 Polar Analytics MCP (Shopify+Meta+GA4) connecté en 30s au lieu de débugger du YAML
-⚡ claude mcp add --web <url-mcp> pour brancher le store data
+2️⃣ 🛒 Shopify Storefront API — Carts multi-delivery (action required)
+📌 cart.deliveryGroups retourne maintenant pickup+shipping (toutes API versions)
+💡 Peut casser le checkout headless TT/PURESOLE silencieusement
+⚡ Grep `deliveryGroups` dans le code headless → ticket urgent si 1 seul groupe assumé
 ━━━━━━━━━━━━━━━
-3️⃣ 📊 Meta Q5 — fenêtre créa post-BFCM Jan 1-15 sous-exploitée
-📌 Concurrence pub en chute libre + audiences chauffées BFCM = ROAS historiques sur Advantage+
-💡 Stocks post-BFCM TT/PURESOLE à écouler à ROAS optimal vs creux mi-jan
-⚡ 2-3 créas "New Year" avant 20 déc, lancer le 26 déc
+3️⃣ 🔌 MCP servers 2026.12.5 — 7 CVEs patchés (injection Windows + DoS)
+📌 cross-spawn et minimatch corrigés sur Git/Filesystem/Everything servers
+💡 MCP servers locaux vulnérables si non mis à jour
+⚡ npm update @modelcontextprotocol/server → vérifier ≥2026.12.5
 ━━━━━━━━━━━━━━━
 📚 Autres axes (1 ligne) :
-📊 TikTok : hook demo-first dans 2s = 35-55% hook rate benchmark 2026
-🤖 ⚠️ Claude Design ferme le 14 déc — exporter avant la deadline
-🧠 Star NotebookLM plugin Obsidian : envoie la note active à NLM en 1 clic
-🛒 Shopify CRO : frais cachés checkout = #1 abandon — afficher dès la fiche produit
-🔌 Apify MCP e-com : pricing concurrents Shopify queryable via Claude
+📊 Ads : Meta ROAS 4.3x avec vidéos TikTok creators réutilisées sur Meta post-BFCM
+🤖 Claude : Design ferme le 14/12 — exporter avant la deadline
+🧠 Knowledge : NotebookLM + Claude via MCP = 1 interface unifiée (tester)
+🛒 Shopify : Custom app tokens expirables obligatoires depuis le 1/12
+🔌 MCP : Prochaine spec repoussée à mars 2027 — pas de migration avant Q1
