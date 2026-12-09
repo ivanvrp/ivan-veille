@@ -1,11 +1,3 @@
-https://noqta.tn/en/blog/ai-second-brain-obsidian-claude-personal-os-2026
-https://shopify.dev/changelog/new-ach-support-for-deferred-payments
-https://commonthreadco.com/blogs/coachs-corner/every-shopify-update-in-2026-updated-weekly
-https://mcp.directory/blog/mcp-2026-07-28-release-candidate
-https://agentpedia.codes/blog/mcp-2026-spec-stateless-tasks-apps
-https://commonthreadco.com/blogs/coachs-corner/metas-new-creative-diversity-score-is-live-in-ads-manager-what-ecommerce-brands-must-act-on-now
-https://support.activtrak.com/hc/en-us/articles/55616626310811-Release-Notes-ActivTrak-MCP-for-Claude-EA
-https://platform.claude.com/docs/en/models/haiku-5-5/overview
 https://platform.claude.com/docs/en/release-notes/overview
 https://shopify.dev/changelog/next-generation-events-are-now-generally-available
 https://www.relevantaudience.com/meta/meta-holiday-playbook-four-phases-q4/
@@ -198,3 +190,11 @@ https://community.obsidian.md/plugins/star-notebooklm
 https://www.get-ryze.ai/blog/boxing-day-meta-ads-post-holiday-clearance
 https://dev.to/davide_conte_12a899361ed1/i-built-an-mcp-server-for-shopify-and-stripe-write-operations-the-gap-nobody-filled-n6
 https://impactconversion.com/blog/shopify-cro-whats-moving-the-needle-2026
+https://code.claude.com/docs/en/changelog#2-1-340
+https://code.claude.com/docs/en/changelog#2-1-339
+https://shopify.dev/changelog/catalog-api-shipping-prices
+https://dev.to/agentiknet/the-real-map-of-mcp-extensions-4-december-2026-5agd
+https://ads.tiktok.com/business/en-US/blog/tiktok-product-preview-4q26
+https://artemxtech.substack.com/p/claude-dynamic-workflows-for-your
+https://github.com/takeshy/obsidian-llm-hub
+https://shopify.dev/changelog/order-editing-discounts-2027-01

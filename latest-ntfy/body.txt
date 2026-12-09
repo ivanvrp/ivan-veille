@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Code 2.1.337 — /plugin install + skills background
-📌 1 commande installe n'importe quel plugin GitHub. Skills tournent en arrière-plan sans bloquer le chat.
-💡 Automations TT/PURESOLE : déploiement plugins custom en 0 config JSON
-⚡ /plugin install <owner/repo> dans Claude Code terminal
+1️⃣ 🤖 CC 2.1.340 — `mv` requiert approval en accept-edits
+📌 Breaking change Dec 8 : scripts headless avec `mv` plantent sans allow rule `Bash(mv *)`
+💡 Routine veille-360 et scripts TT/PURESOLE à patcher immédiatement
+⚡ Ajouter `Bash(mv *)` dans .claude/settings.json permissions
 ━━━━━━━━━━━━━━━
-2️⃣ 🔌 claude mcp add --web — MCP remote sans fichier config
-📌 1 ligne de terminal connecte un serveur MCP distant. Dispo sur plans payants dès maintenant.
-💡 Polar Analytics MCP (Shopify+Meta+GA4) connecté en 30s au lieu de débugger du YAML
-⚡ claude mcp add --web <url-mcp> pour brancher le store data
+2️⃣ 🛒 Shopify Catalog API — shipping prices & delivery dates
+📌 GraphQL retourne délais + prix livraison sur la fiche produit sans app tierce
+💡 PURESOLE dropship : afficher délais réels sur PDP = moins d'abandons SAV
+⚡ Voir entry Dec 5 shopify.dev/changelog → planifier update thème PURESOLE
 ━━━━━━━━━━━━━━━
-3️⃣ 📊 Meta Q5 — fenêtre créa post-BFCM Jan 1-15 sous-exploitée
-📌 Concurrence pub en chute libre + audiences chauffées BFCM = ROAS historiques sur Advantage+
-💡 Stocks post-BFCM TT/PURESOLE à écouler à ROAS optimal vs creux mi-jan
-⚡ 2-3 créas "New Year" avant 20 déc, lancer le 26 déc
+3️⃣ 🔌 MCP Extensions — Tasks/Events/Skills en Beta (4 déc)
+📌 MCP Apps seul Stable ; Tasks (async) + Events + Skills (callable) = Beta
+💡 Skills MCP = exposer veille-360 comme skill appelable depuis tout client MCP
+⚡ Lire dev.to/agentiknet map déc 2026 → anticiper migration crons mars 2027
 ━━━━━━━━━━━━━━━
-📚 Autres axes (1 ligne) :
-📊 TikTok : hook demo-first dans 2s = 35-55% hook rate benchmark 2026
-🤖 ⚠️ Claude Design ferme le 14 déc — exporter avant la deadline
-🧠 Star NotebookLM plugin Obsidian : envoie la note active à NLM en 1 clic
-🛒 Shopify CRO : frais cachés checkout = #1 abandon — afficher dès la fiche produit
-🔌 Apify MCP e-com : pricing concurrents Shopify queryable via Claude
+📚 Autres axes :
+📊 TikTok Smart+ Creative Selections Q4 — discount messaging auto dans les créas
+🤖 CC 2.1.339 (Dec 7) — Haiku 5.5 Bedrock + Remote Control en Code Mode
+🧠 Claude Dynamic Workflows → Obsidian auto-update depuis sources externes
+🛒 API 2027-01 : order editing avec discount support en GraphQL Admin
+🔌 Wix MCP officiel — créer/gérer sites Wix depuis Claude
