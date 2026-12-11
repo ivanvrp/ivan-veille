@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Code 2.1.337 — /plugin install + skills background
-📌 1 commande installe n'importe quel plugin GitHub. Skills tournent en arrière-plan sans bloquer le chat.
-💡 Automations TT/PURESOLE : déploiement plugins custom en 0 config JSON
-⚡ /plugin install <owner/repo> dans Claude Code terminal
+1️⃣ 🤖 Anthropic risque alignement ↑ — pas de Claude majeur avant Q1 2027
+📌 Risque désalign. "très faible"→"faible" / prétraining retardé à janvier
+💡 Calendrier modèles TT/PURESOLE : pas de migration avant Q1 2027
+⚡ Lire résumé exécutif Risk Report (5 min) anthropic.com/news
 ━━━━━━━━━━━━━━━
-2️⃣ 🔌 claude mcp add --web — MCP remote sans fichier config
-📌 1 ligne de terminal connecte un serveur MCP distant. Dispo sur plans payants dès maintenant.
-💡 Polar Analytics MCP (Shopify+Meta+GA4) connecté en 30s au lieu de débugger du YAML
-⚡ claude mcp add --web <url-mcp> pour brancher le store data
+2️⃣ 🛒 Shopify : network access declarations obligatoires (8 déc.)
+📌 Custom apps sans déclaration réseau = rejet App Store ou bugs prod
+💡 Apps TT/PURESOLE à vérifier impérativement dans Partner Dashboard
+⚡ Partners Dashboard → Apps → Config → vérifier network access
 ━━━━━━━━━━━━━━━
-3️⃣ 📊 Meta Q5 — fenêtre créa post-BFCM Jan 1-15 sous-exploitée
-📌 Concurrence pub en chute libre + audiences chauffées BFCM = ROAS historiques sur Advantage+
-💡 Stocks post-BFCM TT/PURESOLE à écouler à ROAS optimal vs creux mi-jan
-⚡ 2-3 créas "New Year" avant 20 déc, lancer le 26 déc
+3️⃣ 🔌 MCP v2.7.0 — Fetch+Memory stables, combo parfait dropship
+📌 Fetch = URL→markdown LLM-ready / Memory = knowledge graph persistant
+💡 PURESOLE : scraper fournisseurs + mémoriser MOQs entre sessions Claude
+⚡ claude mcp add server-fetch + server-memory → tester sur fiche produit
 ━━━━━━━━━━━━━━━
 📚 Autres axes (1 ligne) :
-📊 TikTok : hook demo-first dans 2s = 35-55% hook rate benchmark 2026
-🤖 ⚠️ Claude Design ferme le 14 déc — exporter avant la deadline
-🧠 Star NotebookLM plugin Obsidian : envoie la note active à NLM en 1 clic
-🛒 Shopify CRO : frais cachés checkout = #1 abandon — afficher dès la fiche produit
-🔌 Apify MCP e-com : pricing concurrents Shopify queryable via Claude
+📊 Meta Creative Diversity Score live : 5 dimensions à varier (pénalité Andromeda déc.)
+🤖 Risk Report Anthropic → voir Top 1
+🧠 Gemini Notebook intégré Gemini Web App — 50 sources free, sync bidi
+🛒 Shopify Dec 8 breaking changes → voir Top 2
+🔌 MCP v2.7.0 officiel → voir Top 3
