@@ -1,23 +1,19 @@
-🔥 TOP 3 (à actionner)
+🔥 MUST-WATCH (top analysé Gemini)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Duet GA — plus de waitlist
-📌 Agent proactif email/calendrier, 150+ pays, gratuit Pro/Max/Ultra/Team. Opus 5.5. Team auto-activé le 17 déc.
-💡 Solo founder : triage inbox PURESOLE en autonomie sans token sup.
-⚡ App Claude → onglet Duet → connecter Gmail/Calendar (10 min)
+1️⃣ Claude Code 7 Updates en 2 semaines (10 min)
+💡 Agents async, Slack beta, Android, SDK 1M tokens, Remote Control — Gemini: 9/10 Ivan
+⚡ Activer Remote Control + tester déclenchement Slack sur PURESOLE
 ━━━━━━━━━━━━━━━
-2️⃣ 🤖 Async tools GA API + Managed Agents beta
-📌 Tools longs tournent en arrière-plan pendant que Claude travaille. Opus 4.8+. Managed Agents public beta.
-💡 Veille-360 et scripts PURESOLE bénéficient directement (fetches parallèles).
-⚡ Lire claude.com/blog/async-tools → noter pattern dans Obsidian (5 min)
+2️⃣ Claude Code Nouvelle Interface VS Code (Beginner)
+💡 Nouvelle UI VS Code active par défaut depuis 7 déc (2.1.339) — quota Gemini atteint
+⚡ Ouvrir VS Code + Claude Code pour voir les changements
 ━━━━━━━━━━━━━━━
-3️⃣ 🛒 Shopify API 2027-01 + Polaris 2.1 RC
-📌 Staged manual discounts sur édition commande, blog ref metafields, Picker/Quick-Edit/Table Polaris.
-💡 Réductions partielles PURESOLE sans recréer commande.
-⚡ shopify.dev/changelog/release-notes/2027-01 → repérer breaking changes (10 min)
+3️⃣ Claude Code Skills vs MCPs: Guide Complet 2026
+💡 Comparatif Skills/MCP + coût caché en tokens des MCPs — non analysé
+⚡ Lire: agentsroom.dev/blog/skills-over-mcp-claude-code-tested
 ━━━━━━━━━━━━━━━
-📚 Autres axes (1 ligne) :
-📊 Hook rate Meta moyen 25.44% H1 2026 — kill threshold 20% campagnes PURESOLE
-🤖 Terraform provider Anthropic beta — infra Claude as code
-🧠 NotebookLM + Claude via MCP Medium guide — pipeline veille → Obsidian
-🛒 RAS (Top 3 couvre Shopify)
-🔌 RAS — next MCP spec slippé à mars 2027
+🚀 SKILLS PROPOSÉS : 1
+shopify-webhook-debugger — debug webhook Shopify auto (logs → browser sandboxé → patch)
+━━━━━━━━━━━━━━━
+💡 Insight cross-vidéos :
+Claude Code devient une couche d'exécution multi-plateforme (mobile, Slack, navigateur) — le solo founder devient "pilote d'agents" plutôt qu'exécutant.
