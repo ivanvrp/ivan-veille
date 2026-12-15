@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Duet GA — plus de waitlist
-📌 Agent proactif email/calendrier, 150+ pays, gratuit Pro/Max/Ultra/Team. Opus 5.5. Team auto-activé le 17 déc.
-💡 Solo founder : triage inbox PURESOLE en autonomie sans token sup.
-⚡ App Claude → onglet Duet → connecter Gmail/Calendar (10 min)
+1️⃣ 🤖 Claude Async Tools — GA Messages API
+📌 Claude continue à bosser pendant qu'un outil lent tourne. Fonctionne sur Opus 4.8+. GA le 9 déc.
+💡 PURESOLE/TT : agents sans timeout sur tâches longues (scraping, CSV)
+⚡ Lire docs async-tools + noter flag pour prochain agent
 ━━━━━━━━━━━━━━━
-2️⃣ 🤖 Async tools GA API + Managed Agents beta
-📌 Tools longs tournent en arrière-plan pendant que Claude travaille. Opus 4.8+. Managed Agents public beta.
-💡 Veille-360 et scripts PURESOLE bénéficient directement (fetches parallèles).
-⚡ Lire claude.com/blog/async-tools → noter pattern dans Obsidian (5 min)
+2️⃣ 🛒 Shopify Token Expiry — Deadline Jan 1 2027
+📌 Toutes apps publiques Shopify doivent migrer vers tokens expirables. Deadline dans 17j.
+💡 PURESOLE : vérifier apps Admin API avant le 1er jan ou risque délistage
+⚡ Shopify Partners → apps actives → guide migration token
 ━━━━━━━━━━━━━━━
-3️⃣ 🛒 Shopify API 2027-01 + Polaris 2.1 RC
-📌 Staged manual discounts sur édition commande, blog ref metafields, Picker/Quick-Edit/Table Polaris.
-💡 Réductions partielles PURESOLE sans recréer commande.
-⚡ shopify.dev/changelog/release-notes/2027-01 → repérer breaking changes (10 min)
+3️⃣ 🤖 Claude Code sur Android — via app Claude
+📌 Onglet Code dans l'app Claude : cloud sessions + Remote Control depuis mobile.
+💡 Monitorer workflows PURESOLE/TT depuis téléphone sans ordi
+⚡ Update app Claude Android + activer Remote Control
 ━━━━━━━━━━━━━━━
 📚 Autres axes (1 ligne) :
-📊 Hook rate Meta moyen 25.44% H1 2026 — kill threshold 20% campagnes PURESOLE
-🤖 Terraform provider Anthropic beta — infra Claude as code
-🧠 NotebookLM + Claude via MCP Medium guide — pipeline veille → Obsidian
-🛒 RAS (Top 3 couvre Shopify)
-🔌 RAS — next MCP spec slippé à mars 2027
+📊 Meta AI Creative Solution Brand Memory en early access — tester pour PURESOLE
+🤖 Claude Sonnet 4.6 retiré le 8 déc — vérifier prompts codés en dur
+🧠 RAS
+🛒 Shopify CLI : service account tokens breaking change
+🔌 dtc-mcp : Shopify+Meta+TikTok dans Claude — très pertinent PURESOLE
