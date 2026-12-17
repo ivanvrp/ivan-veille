@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Duet GA — plus de waitlist
-📌 Agent proactif email/calendrier, 150+ pays, gratuit Pro/Max/Ultra/Team. Opus 5.5. Team auto-activé le 17 déc.
-💡 Solo founder : triage inbox PURESOLE en autonomie sans token sup.
-⚡ App Claude → onglet Duet → connecter Gmail/Calendar (10 min)
+1️⃣ 🤖 Claude Design/Slides GA + Voice beta + SSH GA
+📌 Design/Slides en GA, Voice bêta dans Claude Code/Desktop, SSH sessions GA
+💡 Solo founder TT/PURESOLE : briefer oralement, déployer sur VPS
+⚡ Activer Voice bêta dans Claude Desktop (< 5 min)
 ━━━━━━━━━━━━━━━
-2️⃣ 🤖 Async tools GA API + Managed Agents beta
-📌 Tools longs tournent en arrière-plan pendant que Claude travaille. Opus 4.8+. Managed Agents public beta.
-💡 Veille-360 et scripts PURESOLE bénéficient directement (fetches parallèles).
-⚡ Lire claude.com/blog/async-tools → noter pattern dans Obsidian (5 min)
+2️⃣ 🛒 Shopify Buy Again : abonnements + persos + add-ons
+📌 Re-order préserve désormais selling plan, gravures et add-ons auto
+💡 PURESOLE : moins de tickets SAV sur rachats personnalisés
+⚡ Tester re-order article personnalisé dans admin Shopify
 ━━━━━━━━━━━━━━━
-3️⃣ 🛒 Shopify API 2027-01 + Polaris 2.1 RC
-📌 Staged manual discounts sur édition commande, blog ref metafields, Picker/Quick-Edit/Table Polaris.
-💡 Réductions partielles PURESOLE sans recréer commande.
-⚡ shopify.dev/changelog/release-notes/2027-01 → repérer breaking changes (10 min)
+3️⃣ 🔌 JasperX MCP server PIM : fiche produit via Claude
+📌 Claude audite + rédige + sauvegarde en base le catalogue PIM
+💡 Catalogue PURESOLE : compléter fiches manquantes en langage naturel
+⚡ Chercher GitHub JasperX MCP + noter pattern PIM-MCP
 ━━━━━━━━━━━━━━━
 📚 Autres axes (1 ligne) :
-📊 Hook rate Meta moyen 25.44% H1 2026 — kill threshold 20% campagnes PURESOLE
-🤖 Terraform provider Anthropic beta — infra Claude as code
-🧠 NotebookLM + Claude via MCP Medium guide — pipeline veille → Obsidian
-🛒 RAS (Top 3 couvre Shopify)
-🔌 RAS — next MCP spec slippé à mars 2027
+📊 Meta Ads Library vs TikTok CC : benchmarking créatifs (16 déc)
+🤖 Dev Platform : API tracing advisor + Managed Agents compactions
+🧠 Gemini Notebook (ex-NotebookLM) + Gemini 4 : -93% hallu
+🛒 Shopify Flow : triggers Updated companies/pages/inventory
+🔌 MCP Registry : 95k serveurs, 70% hosted
