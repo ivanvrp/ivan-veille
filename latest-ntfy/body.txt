@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Duet GA — plus de waitlist
-📌 Agent proactif email/calendrier, 150+ pays, gratuit Pro/Max/Ultra/Team. Opus 5.5. Team auto-activé le 17 déc.
-💡 Solo founder : triage inbox PURESOLE en autonomie sans token sup.
-⚡ App Claude → onglet Duet → connecter Gmail/Calendar (10 min)
+1️⃣ 🔌 MCP servers v2.9.0 : failles corrigées
+📌 Fuite de credentials git (ext::) + CPU-exhaustion filesystem corrigés (18 déc). Install npm date-versionnée = upgrade manuel @2.5.0.
+💡 Si filesystem/git MCP sur vault ou repos TT/PURESOLE : tokens exposés avant 2026.12.18.
+⚡ `claude mcp list` → réinstaller filesystem@2.5.0 / git 2026.12.18
 ━━━━━━━━━━━━━━━
-2️⃣ 🤖 Async tools GA API + Managed Agents beta
-📌 Tools longs tournent en arrière-plan pendant que Claude travaille. Opus 4.8+. Managed Agents public beta.
-💡 Veille-360 et scripts PURESOLE bénéficient directement (fetches parallèles).
-⚡ Lire claude.com/blog/async-tools → noter pattern dans Obsidian (5 min)
+2️⃣ 🤖 Claude Code 2.1.349→352
+📌 MCP Events (beta : serveurs réveillent la session), règles deny/ask par paramètre MCP, workflows reprenables, 64 subagents.
+💡 Verrouiller les MCP d'écriture ; veille-360 résiste aux resets de quota.
+⚡ `claude update` + règle ask sur outils MCP d'écriture
 ━━━━━━━━━━━━━━━
-3️⃣ 🛒 Shopify API 2027-01 + Polaris 2.1 RC
-📌 Staged manual discounts sur édition commande, blog ref metafields, Picker/Quick-Edit/Table Polaris.
-💡 Réductions partielles PURESOLE sans recréer commande.
-⚡ shopify.dev/changelog/release-notes/2027-01 → repérer breaking changes (10 min)
+3️⃣ 🛒 Shopify Checkout Blocks : branding supprimé le 31/12
+📌 L'éditeur de branding de l'app Checkout Blocks disparaît (source secondaire, à vérifier).
+💡 Checkout PURESOLE/TT sans branding = baisse de confiance en pleine saison.
+⚡ Admin → Paramètres → Checkout : vérifier branding natif + capture
 ━━━━━━━━━━━━━━━
-📚 Autres axes (1 ligne) :
-📊 Hook rate Meta moyen 25.44% H1 2026 — kill threshold 20% campagnes PURESOLE
-🤖 Terraform provider Anthropic beta — infra Claude as code
-🧠 NotebookLM + Claude via MCP Medium guide — pipeline veille → Obsidian
-🛒 RAS (Top 3 couvre Shopify)
-🔌 RAS — next MCP spec slippé à mars 2027
+📚 Autres axes :
+📊 RAS 48h (Meta : score diversité créative = varier angles, pas hooks)
+🤖 Claude Conjectures biologie : hors e-com
+🧠 notebooklm-obsidian-loop : skill Claude Code NotebookLM→vault
+🛒 Fall '26 : WebMCP par défaut sur storefronts
+🔌 Skills via serveurs MCP (beta, GA en 2.1.353)
