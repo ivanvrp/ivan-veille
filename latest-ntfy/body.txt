@@ -1,23 +1,11 @@
-🔥 TOP 3 (à actionner)
+🔥 MUST-WATCH
 ━━━━━━━━━━━━━━━
-1️⃣ 🔌 Claude Code 2.1.353 : MCP skills GA
-📌 Les serveurs MCP peuvent livrer leurs skills dans Claude Code (~18 déc, source tierce).
-💡 Un MCP Shopify/analytics TT/PURESOLE embarque ses propres skills.
-⚡ claude update + lire le changelog officiel
+Aucune vidéo YouTube <14j vérifiable cette semaine
+💡 Claude Code 2.1.353 : Skills depuis serveurs MCP en GA
+⚡ Mettre à jour MCP servers v2.9.0 (fixes sécu filesystem + git)
 ━━━━━━━━━━━━━━━
-2️⃣ 📊 Test hooks : corps fixe, 5 hooks
-📌 Même corps+offre, 5 hooks, lecture en 3-5j. Fatigue créa : TikTok 7-14j, Meta 3-6 sem (claims vendeurs).
-💡 Cadence de renos créas TempleTwins / PURESOLE.
-⚡ Lister 5 hooks pour le winner PURESOLE
+🚀 SKILLS PROPOSÉS : 0
+Aucun
 ━━━━━━━━━━━━━━━
-3️⃣ 🧠 Claude Code + NotebookLM + Obsidian
-📌 20 vidéos YouTube → notes citées + graphe Obsidian via skill notebooklm-import.
-💡 Ingérer la veille concurrents/ads dans le vault.
-⚡ Tester le skill sur 1 playlist
-━━━━━━━━━━━━━━━
-📚 Autres axes :
-📊 Meta Andromeda : variété créative > duplication
-🤖 Claude Code : sandbox macOS autorise git clone
-🧠 nb2ob : sync NotebookLM → Obsidian
-🛒 RAS (shopify.dev injoignable)
-🔌 Skills over MCP / Tasks GA, 950+ connecteurs
+💡 Insight cross-vidéos :
+Pattern officiel : 1 MCP par système (Shopify AI Toolkit) + skills fines par-dessus.
