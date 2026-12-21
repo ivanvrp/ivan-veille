@@ -1,10 +1,3 @@
-https://checkoutpage.com/blog/best-mcp-servers-for-ecommerce
-https://ecomcalctools.com/blog/ecommerce-tiktok-ads/
-https://cryptobriefing.com/anthropic-launches-public-beta-for-claude-managed-agents-enhancing-ai-workflows/
-https://xenospectrum.com/en/claude-managed-agents-dynamic-workflows/
-https://vanja.io/managed-agents-dynamic-workflows/
-https://www.shopify.com/news/introducing-canvas
-https://aiweekly.co/alerts/shopify-launches-canvas-chat-driven-store-builder-on-sidekick
 https://alternativeto.net/news/2026/10/shopify-introduces-canvas-a-new-ai-powered-live-store-design-view/
 https://commonthreadco.com/blogs/coachs-corner/meta-holiday-insights-center-2026-q4-ecommerce
 https://www.techjuice.pk/meta-ai-advertising-tools-advertising-week-2026/
@@ -198,3 +191,10 @@ https://github.com/Desperado1001/notebooklm-obsidian-loop
 https://gencerkarakaya.com/blog/shopify-fall-26-exponential-developer-changelog
 https://www.claudaily.com/news/claude-ai-updates-december-2026
 https://nokiamob.net/2026/12/17/4dev-com-launches-an-mcp-server-for-chatgpt-and-claude/
+https://www.havoptic.com/r/claude-code-2.1.353
+https://winninghunter.com/blog/anatomy-of-a-scaling-meta-ad
+https://artemxtech.substack.com/p/notebooklm-has-a-knowledge-graph
+https://segwise.ai/blog/meta-creative-strategy-ecommerce-2026
+https://www.anthropic.com/conjectures
+https://github.com/DaviAlcanfor/nb2ob
+https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
