@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Opus 5.6 & Sonnet 5.6 (21 déc)
-📌 Prix inchangés (Sonnet $2/$10, Opus $4/$20). Thinking toujours actif : thinking off = erreur. Usage x2 jusqu'au 3 janv.
-💡 Tes appels Sonnet 5.5 sans thinking peuvent casser ; fenêtre x2 pour avancer TT/PURESOLE.
-⚡ Passer 1 script en claude-sonnet-5-6, effort Low + max_tokens relevé.
+1️⃣ 🤖 Claude : usage x2 jusqu'au 3 janv.
+📌 Limites doublées du 21 déc au 3 janv. 2027 (le reset banked a expiré le 24 déc).
+💡 9 jours pour lancer les gros chantiers TT/PURESOLE en Claude Code.
+⚡ Lister 2 chantiers lourds et démarrer le 1er maintenant.
 ━━━━━━━━━━━━━━━
-2️⃣ 🔌 Skills over MCP GA + MCP tunnels GA
-📌 Les serveurs MCP livrent des skills avec leurs outils (ON par défaut Pro/Max/Ultra). Tunnels MCP privés = Enterprise.
-💡 Un MCP Shopify/analytics peut embarquer ses playbooks CRO/reporting.
-⚡ Connecter 1 MCP avec skills et vérifier qu'ils apparaissent.
+2️⃣ 🔌 MCP Shopify analytics (read-only)
+📌 Plusieurs MCP open source (ShopifyQL/GraphQL) : ventes, produits, stock, trafic.
+💡 Interroger TT et PURESOLE en langage naturel, sans l'admin.
+⚡ Installer 1 MCP + token read-only sur la boutique test : "top 5 produits 7j".
 ━━━━━━━━━━━━━━━
-3️⃣ 🛒 Shopify : tokens offline expirants obligatoires
-📌 Nouvelles custom apps : offline tokens expirants requis (depuis 1er déc). Polaris 2.1 en RC. (détails non vérifiés)
-💡 Scripts/apps maison PURESOLE (stock, sync) doivent gérer le refresh.
-⚡ Lister tes apps/scripts avec token Admin à adapter.
+3️⃣ 📊 Meta : la créa = le ciblage
+📌 Hook rate 25% ok / 30% bon / 40%+ élite ; vie d'une créa 3-6 sem Meta, 7-14 j TikTok.
+💡 Grille simple pour trier les créas post-BFCM/Boxing Day.
+⚡ Exporter le hook rate des 10 dernières créas, marquer celles <25%.
 ━━━━━━━━━━━━━━━
 📚 Autres axes :
-📊 UGC IA $5-30/asset : bon pour tester hooks, pas créa principale
-🤖 Claude Code 15 déc : plan chat → clé API Console stoppé en VS Code/-p
-🧠 CLAUDE.md à la racine du vault + workflows daily/weekly
-🛒 RAS (shopify.dev inaccessible)
-🔌 Spec MCP 2026-07-28 : serveurs serverless/edge
+📊 Andromeda : diversifier les angles, pas les audiences
+🤖 Opus/Sonnet 5.6 : surveiller les faux refus (safeguards stricts)
+🧠 RAS (doublons NotebookLM/Obsidian)
+🛒 RAS (pas de nouveau changelog confirmé, Winter '27 pas sorti)
+🔌 Skills over MCP GA déjà vu, voir Top 2
