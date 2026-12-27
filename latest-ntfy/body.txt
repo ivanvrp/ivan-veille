@@ -1,23 +1,23 @@
 🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude : usage x2 jusqu'au 3 janv.
-📌 Limites doublées du 21 déc au 3 janv. 2027 (le reset banked a expiré le 24 déc).
-💡 9 jours pour lancer les gros chantiers TT/PURESOLE en Claude Code.
-⚡ Lister 2 chantiers lourds et démarrer le 1er maintenant.
+1️⃣ 🤖 Claude Code 2.1.354 : Opus/Sonnet 5.6 par défaut
+📌 1M contexte (Opus $4/$20, Sonnet $2/$10). Sonnet 5.6 erreur si CLAUDE_CODE_EXTRA_BODY coupe le thinking.
+💡 Tes routines/skills peuvent casser ; 1M utile pour catalogues TT/PURESOLE.
+⚡ grep -r CLAUDE_CODE_EXTRA_BODY ~/.claude + check taille MEMORY.md
 ━━━━━━━━━━━━━━━
-2️⃣ 🔌 MCP Shopify analytics (read-only)
-📌 Plusieurs MCP open source (ShopifyQL/GraphQL) : ventes, produits, stock, trafic.
-💡 Interroger TT et PURESOLE en langage naturel, sans l'admin.
-⚡ Installer 1 MCP + token read-only sur la boutique test : "top 5 produits 7j".
+2️⃣ 🛒 Shopify : changements API fin d'année
+📌 REST gift cards : scope write_customers requis dès 1er fév 2027. Tokens offline expirants obligatoires (custom apps) depuis 1er déc.
+💡 Apps/scripts custom TT/PURESOLE peuvent casser (source via snippet, non vérifiée).
+⚡ Lister les apps utilisant gift cards REST / token offline, ajouter le scope.
 ━━━━━━━━━━━━━━━
-3️⃣ 📊 Meta : la créa = le ciblage
-📌 Hook rate 25% ok / 30% bon / 40%+ élite ; vie d'une créa 3-6 sem Meta, 7-14 j TikTok.
-💡 Grille simple pour trier les créas post-BFCM/Boxing Day.
-⚡ Exporter le hook rate des 10 dernières créas, marquer celles <25%.
+3️⃣ 📊 BFCM 2026 : bilan ad spend (Triple Whale)
+📌 ~$972M suivis, Meta ≈ $655M. Plus de revenu mais coût par client en hausse ; statiques toujours fiables.
+💡 CAC en hausse : budgéter Q1 sur CPA normal, pas de pic.
+⚡ Comparer CPA BFCM TT vs moyenne 30j pour plafonner le scaling.
 ━━━━━━━━━━━━━━━
 📚 Autres axes :
-📊 Andromeda : diversifier les angles, pas les audiences
-🤖 Opus/Sonnet 5.6 : surveiller les faux refus (safeguards stricts)
-🧠 RAS (doublons NotebookLM/Obsidian)
-🛒 RAS (pas de nouveau changelog confirmé, Winter '27 pas sorti)
-🔌 Skills over MCP GA déjà vu, voir Top 2
+📊 Voir Top 3 (chiffres vendor, prudence)
+🤖 Skills over MCP GA (18 déc) déjà vu
+🧠 RAS nouveauté : Sonnet pour le bulk linking (coût Opus élevé)
+🛒 Voir Top 2 ; pas de Winter '27 indexée
+🔌 RAS : Tasks/Elicitation GA (nov), pas de nouveau serveur
