@@ -1,9 +1,3 @@
-https://dev.to/johnsmithh/shopify-shop-update-october-5-2026-faster-checkout-and-synced-carts-1djl
-https://ecommerceparadise.com/shopify-return-shipping-fee-tax/
-https://venturebeat.com/technology/anthropic-launches-claude-haiku-5-5-with-90-api-price-reduction-matching-gpt-6-luna
-https://mcp.harishgarg.com/use/notion/mcp-server/with/claude-code
-https://agentkit.best/blog/claude-code-guides/connect-notion-to-claude-code-official-notion-mcp-setup-guide
-https://techcrunch.com/2026/10/01/shopify-debuts-canvas-a-way-to-build-online-stores-by-chatting-with-ai/
 https://commonthreadco.com/blogs/coachs-corner/shopify-canvas-ai-site-builder-ecommerce-q4-2026
 https://askphill.com/blogs/blog/shopify-canvas
 https://contextbolt.com/blog/notion-mcp/
@@ -198,3 +192,9 @@ https://influencermarketinghub.com/meta-andromeda-update-explained-how-meta-ads-
 https://shopify.com/editions/fall2026
 https://thenewstack.io/mcp-skills-tasks-claude/
 https://www.triplewhale.com/bfcm-2026
+https://www.youtube.com/watch?v=nBIWhEUmnzw
+https://www.youtube.com/watch?v=BGyI4BYhstk
+https://www.youtube.com/watch?v=FBqiBpiCiME
+https://www.youtube.com/watch?v=REIB4IcOh3U
+https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude

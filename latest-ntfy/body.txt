@@ -1,23 +1,21 @@
-🔥 TOP 3 (à actionner)
+🔥 MUST-WATCH (3)
 ━━━━━━━━━━━━━━━
-1️⃣ 🤖 Claude Code 2.1.354 : Opus/Sonnet 5.6 par défaut
-📌 1M contexte (Opus $4/$20, Sonnet $2/$10). Sonnet 5.6 erreur si CLAUDE_CODE_EXTRA_BODY coupe le thinking.
-💡 Tes routines/skills peuvent casser ; 1M utile pour catalogues TT/PURESOLE.
-⚡ grep -r CLAUDE_CODE_EXTRA_BODY ~/.claude + check taille MEMORY.md
+1️⃣ Opus 5.6 Is Blowing My Mind (Tested)
+💡 Boutique e-com complète en 1 prompt, visuels générés par code
+⚡ Tester le prompt "complete online store, no placeholders" pour PURESOLE
 ━━━━━━━━━━━━━━━
-2️⃣ 🛒 Shopify : changements API fin d'année
-📌 REST gift cards : scope write_customers requis dès 1er fév 2027. Tokens offline expirants obligatoires (custom apps) depuis 1er déc.
-💡 Apps/scripts custom TT/PURESOLE peuvent casser (source via snippet, non vérifiée).
-⚡ Lister les apps utilisant gift cards REST / token offline, ajouter le scope.
+2️⃣ Claude Code v2.1.354 — Opus/Sonnet 5.6
+💡 1M contexte, transfert de fichiers connecteurs, Shift+Up/Down = effort
+⚡ Mettre à jour Claude Code et lire le changelog (2.1.347 casse CLAUDE_CONFIG_DIR)
 ━━━━━━━━━━━━━━━
-3️⃣ 📊 BFCM 2026 : bilan ad spend (Triple Whale)
-📌 ~$972M suivis, Meta ≈ $655M. Plus de revenu mais coût par client en hausse ; statiques toujours fiables.
-💡 CAC en hausse : budgéter Q1 sur CPA normal, pas de pic.
-⚡ Comparer CPA BFCM TT vs moyenne 30j pour plafonner le scaling.
+3️⃣ Claude Computer Use with Opus 5.6
+💡 Autonome mais lent (10-15 min) et sans sandbox
+⚡ À regarder seulement si back-office sans API
 ━━━━━━━━━━━━━━━
-📚 Autres axes :
-📊 Voir Top 3 (chiffres vendor, prudence)
-🤖 Skills over MCP GA (18 déc) déjà vu
-🧠 RAS nouveauté : Sonnet pour le bulk linking (coût Opus élevé)
-🛒 Voir Top 2 ; pas de Winter '27 indexée
-🔌 RAS : Tasks/Elicitation GA (nov), pas de nouveau serveur
+🚀 SKILLS PROPOSÉS : 3
+- shopify-storefront-generator (maquette boutique complète)
+- shopify-connector-file-sync (idée vague)
+- shopify-bulk-admin-operator (computer use, risque élevé)
+━━━━━━━━━━━━━━━
+💡 Insight cross-vidéos :
+Opus/Sonnet 5.6 et skills MCP en GA : le levier pour Ivan est le connecteur Shopify officiel, pas de nouveaux outils.
