@@ -1,21 +1,24 @@
-🔥 MUST-WATCH (3)
+🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ Opus 5.6 Is Blowing My Mind (Tested)
-💡 Boutique e-com complète en 1 prompt, visuels générés par code
-⚡ Tester le prompt "complete online store, no placeholders" pour PURESOLE
+1️⃣ 🔌 Skills over MCP : ON par défaut Team/Ent le 21/01
+📌 GA depuis le 18/12. Les MCP livrent des skills avec leurs outils. Pro/Max/Ultra : déjà ON.
+💡 Un MCP tiers peut injecter des instructions dans tes sessions TT/PURESOLE.
+⚡ Lister tes MCP connectés et vérifier lesquels exposent des skills.
 ━━━━━━━━━━━━━━━
-2️⃣ Claude Code v2.1.354 — Opus/Sonnet 5.6
-💡 1M contexte, transfert de fichiers connecteurs, Shift+Up/Down = effort
-⚡ Mettre à jour Claude Code et lire le changelog (2.1.347 casse CLAUDE_CONFIG_DIR)
+2️⃣ 🤖 Claude Code 2.1.358 : Opus/Sonnet 5.6 par défaut
+📌 Modèles 5.6 par défaut. /release-notes devient /changelog. Option sandbox macOS allowNewRepositories.
+💡 Tes routines (veille-360 incluse) tournent sur ces défauts.
+⚡ grep -r CLAUDE_CODE_EXTRA_BODY ~/.claude
 ━━━━━━━━━━━━━━━
-3️⃣ Claude Computer Use with Opus 5.6
-💡 Autonome mais lent (10-15 min) et sans sandbox
-⚡ À regarder seulement si back-office sans API
+3️⃣ 🛒 Shopify : échéances API
+📌 write_customers requis pour gift cards REST dès le 01/02/2027. Tokens offline expirants obligatoires pour les nouvelles custom apps.
+💡 Apps/scripts custom TT/PURESOLE peuvent casser.
+⚡ Lister les custom apps, vérifier scopes et refresh token.
 ━━━━━━━━━━━━━━━
-🚀 SKILLS PROPOSÉS : 3
-- shopify-storefront-generator (maquette boutique complète)
-- shopify-connector-file-sync (idée vague)
-- shopify-bulk-admin-operator (computer use, risque élevé)
-━━━━━━━━━━━━━━━
-💡 Insight cross-vidéos :
-Opus/Sonnet 5.6 et skills MCP en GA : le levier pour Ivan est le connecteur Shopify officiel, pas de nouveaux outils.
+(Run calme : les 3 sont des rappels avec un détail neuf)
+📚 Autres axes :
+📊 Hook rate Meta : 25% ok, 40%+ élite. Créa TikTok 7-14j vs Meta 3-6 sem.
+🤖 Voir Top 2
+🧠 RAS
+🛒 RAS Horizon/Sidekick/Winter 27
+🔌 MongoDB MCP : maj mineure du 10/12
