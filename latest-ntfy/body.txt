@@ -1,21 +1,18 @@
-🔥 MUST-WATCH (3)
+🔥 TOP 2 (semaine calme, fêtes)
 ━━━━━━━━━━━━━━━
-1️⃣ Opus 5.6 Is Blowing My Mind (Tested)
-💡 Boutique e-com complète en 1 prompt, visuels générés par code
-⚡ Tester le prompt "complete online store, no placeholders" pour PURESOLE
+1️⃣ 🤖🔌 Claude Code 2.1.353 : MCP durci
+📌 Les hooks mcp_tool bloquent l'action si le serveur MCP coupe (sauf onFailure:continue). Opus 4.1 retiré de Bedrock le 8 janv 2027.
+💡 Tes routines/hooks MCP (Shopify) peuvent se bloquer ou casser si épinglés sur opus-4-1.
+⚡ grep -rE "opus-4-1|mcp_tool" ~/.claude puis ajouter onFailure:continue aux hooks non critiques.
 ━━━━━━━━━━━━━━━
-2️⃣ Claude Code v2.1.354 — Opus/Sonnet 5.6
-💡 1M contexte, transfert de fichiers connecteurs, Shift+Up/Down = effort
-⚡ Mettre à jour Claude Code et lire le changelog (2.1.347 casse CLAUDE_CONFIG_DIR)
+2️⃣ 🧠 Obsidian Copilot 4.2.0 (16 déc, annonce non couverte)
+📌 Claude Code lancé dans Obsidian, recherche notes gratuite, "Add to chat" sur tableaux/PDF, Cmd+F dans le chat.
+💡 Interroger le vault Veille/auto avec Claude sans passer par GitHub.
+⚡ Installer Copilot et demander "résume les actions en attente des 4 derniers digests".
 ━━━━━━━━━━━━━━━
-3️⃣ Claude Computer Use with Opus 5.6
-💡 Autonome mais lent (10-15 min) et sans sandbox
-⚡ À regarder seulement si back-office sans API
-━━━━━━━━━━━━━━━
-🚀 SKILLS PROPOSÉS : 3
-- shopify-storefront-generator (maquette boutique complète)
-- shopify-connector-file-sync (idée vague)
-- shopify-bulk-admin-operator (computer use, risque élevé)
-━━━━━━━━━━━━━━━
-💡 Insight cross-vidéos :
-Opus/Sonnet 5.6 et skills MCP en GA : le levier pour Ivan est le connecteur Shopify officiel, pas de nouveaux outils.
+📚 Autres axes :
+📊 Andromeda : créas variées > ciblage (hook rate >25%, hold >40%)
+🤖 Opus/Sonnet 5.6 par défaut : déjà couvert le 27/12
+🧠 Workflow Claude Code + NotebookLM + Obsidian : rien de neuf, Sonnet pour le bulk
+🛒 RAS : pas de Winter '27 Edition indexée, API 2027-01 en RC
+🔌 MCP Shopify officiel hébergé (setup.shopify.com/mcp) > serveurs communautaires à token
