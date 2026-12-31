@@ -1,9 +1,3 @@
-https://commonthreadco.com/blogs/coachs-corner/shopify-canvas-ai-site-builder-ecommerce-q4-2026
-https://askphill.com/blogs/blog/shopify-canvas
-https://contextbolt.com/blog/notion-mcp/
-https://www.manilatimes.net/2026/10/15/tmt-newswire/globenewswire/shopify-marketing-agency-advisory-october-api-update-changes-how-shipping-inventory-and-order-apps-work/2446622
-https://appdevelopermagazine.com/meta-unveils-holiday-ecommerce-playbook-at-playa-vista-summit/amp/
-https://www.businesstoday.com.my/2026/08/26/higgsfield-secures-us400-million-series-b-at-us5-4-billion-valuation/
 https://pyshine.com/Claudian-Claude-Code-Obsidian-Plugin/
 https://github.com/Roasbeef/obsidian-claude-code
 https://github.com/modelcontextprotocol/go-sdk/releases
@@ -198,3 +192,9 @@ https://www.youtube.com/watch?v=FBqiBpiCiME
 https://www.youtube.com/watch?v=REIB4IcOh3U
 https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
 https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude
+https://github.com/logancyang/obsidian-copilot/releases
+https://influencermarketinghub.com/meta-andromeda-update-explained-how-meta-ads-work-now/
+https://segwise.ai/blog/meta-creative-strategy-ecommerce-2026
+https://chaseai.io/blog/claude-code-notebooklm-obsidian-research-workflow
+https://mcpservers.org/remote-mcp-servers/shopify
+https://code.claude.com/docs/en/changelog
