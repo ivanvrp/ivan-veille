@@ -1,21 +1,23 @@
-🔥 MUST-WATCH (3)
+🔥 TOP 3 (à actionner)
 ━━━━━━━━━━━━━━━
-1️⃣ Opus 5.6 Is Blowing My Mind (Tested)
-💡 Boutique e-com complète en 1 prompt, visuels générés par code
-⚡ Tester le prompt "complete online store, no placeholders" pour PURESOLE
+1️⃣ 📊 Meta Creative Playbook 2027
+📌 Hook rate: 25% solide, 30% bon, 40%+ élite. Tester en changeant seulement les 3 premières sec.
+💡 Grille de tri des créas TempleTwins/PURESOLE; AI UGC pour le volume de hooks.
+⚡ Ajouter colonne "hook rate" au tracker, couper <25%.
 ━━━━━━━━━━━━━━━
-2️⃣ Claude Code v2.1.354 — Opus/Sonnet 5.6
-💡 1M contexte, transfert de fichiers connecteurs, Shift+Up/Down = effort
-⚡ Mettre à jour Claude Code et lire le changelog (2.1.347 casse CLAUDE_CONFIG_DIR)
+2️⃣ 🤖 Claude Code: échéances début janvier
+📌 Opus/Sonnet 5.6 par défaut (2.1.354); 2.1.358 fix auto mode Windows. Tiers: Opus 4.1 retiré Bedrock 8 janv. (à confirmer).
+💡 Évite qu'une routine casse sur un modèle retiré.
+⚡ claude update + vérifier l'ID modèle des skills.
 ━━━━━━━━━━━━━━━
-3️⃣ Claude Computer Use with Opus 5.6
-💡 Autonome mais lent (10-15 min) et sans sandbox
-⚡ À regarder seulement si back-office sans API
+3️⃣ 🧠 Claude Code + NotebookLM + Obsidian
+📌 Boucle recherche→analyse→vault, CLAUDE.md à la racine; coût 100$+ si Opus en bulk.
+💡 Colle à ton stack Veille/auto → vault; Sonnet pour le bulk.
+⚡ Relire/créer le CLAUDE.md du vault.
 ━━━━━━━━━━━━━━━
-🚀 SKILLS PROPOSÉS : 3
-- shopify-storefront-generator (maquette boutique complète)
-- shopify-connector-file-sync (idée vague)
-- shopify-bulk-admin-operator (computer use, risque élevé)
-━━━━━━━━━━━━━━━
-💡 Insight cross-vidéos :
-Opus/Sonnet 5.6 et skills MCP en GA : le levier pour Ivan est le connecteur Shopify officiel, pas de nouveaux outils.
+📚 Autres axes :
+📊 UGC = 64% des ads scalées (10k créas Winning Hunter)
+🤖 Anthropic: constitution + policy 21 déc. (peu actionnable)
+🧠 Voir Top 3 #3
+🛒 RAS (shopify.dev inaccessible)
+🔌 RAS
